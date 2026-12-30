@@ -1,7 +1,5 @@
 # TriDrift-ORAN
 
-Code and results for the paper **"Not All Drift Is an Attack: Deciding When to Re-adapt Intrusion Detectors in O-RAN with Few Labels"**, submitted to SBRC 2027.
-
 TriDrift is a post-detection policy for anomaly-based IDS on O-RAN RAN KPIs. Each time a drift detector fires, it characterizes the change and decides whether to re-adapt the normality profile, raise an alert, or query an analyst for a few labels.
 
 ## Repository contents
