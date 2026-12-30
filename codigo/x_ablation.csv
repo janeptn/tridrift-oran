@@ -1,0 +1,6 @@
+signals,auc_test
+all 8 signals,0.7721438252411704
+mean shift only (i-iii),0.7254245395838317
+tails only (iv-vi),0.7622578330542933
+without UE signals (i-vi),0.767519732121502
+UE signals only (vii-viii),0.655425336841266

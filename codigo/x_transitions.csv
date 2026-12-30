@@ -1,0 +1,6 @@
+,count
+malicious_onset,90
+attack_end+benign_change,60
+attack_end_only,30
+benign_mobility,24
+benign_mix,6
