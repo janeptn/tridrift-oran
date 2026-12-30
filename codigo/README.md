@@ -13,6 +13,6 @@ Ordem de execução:
 Arquivos: `streams.py` (construção dos fluxos), `sim.py` (perfil, caracterização, política e baselines).
 Calibração e teste usam sessões disjuntas do testbed (ver `split_sessions`).
 
-v2: `python extras.py` — análises pedidas na revisão (recontagem de transições, pesos e ablação dos sinais,
+v2: `python extras.py` — análises (recontagem de transições, pesos e ablação dos sinais,
 sensibilidade de theta e da regra >=1/>=2, TPR por tipo de ataque, latência da caracterização e teste de estresse
 com drift benigno forte). Saídas em `x_*.csv`.
