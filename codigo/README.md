@@ -1,4 +1,4 @@
-# Experimentos — Nem todo drift é ataque (SBRC 2027, v1)
+# Experimentos 
 
 Requisitos: Python 3.11+, `pip install river pandas pyarrow scikit-learn scipy matplotlib`.
 Dados: `dtst.csv` do dataset OpenIreland (Mendeley Data, DOI 10.17632/t2rzh9y4mp.1).
