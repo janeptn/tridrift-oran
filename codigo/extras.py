@@ -1,4 +1,4 @@
-"""Análises adicionais pedidas na revisão (fluxos de TESTE e calibração já existentes)."""
+"""Análises adicionais (fluxos de TESTE e calibração já existentes)."""
 import pickle
 from multiprocessing import Pool
 
